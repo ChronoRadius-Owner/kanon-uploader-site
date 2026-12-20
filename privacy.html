@@ -20,11 +20,12 @@
 <body>
 <main>
   <h1>プライバシー ポリシー</h1>
-  <p class="lead">Kanon Uploader ／ 施行日: 2026 年 12 月 15 日</p>
+  <p class="lead">Kanon Uploader ／ 施行日: 2026 年 12 月 15 日 ／ 改定日: {{REVISED_DATE}}（9 章 TikTok を追加）</p>
 
   <h2>1. このポリシーの対象</h2>
   <p>このポリシーは、ChronoRadius（以下「運営者」）が自分の YouTube チャンネルのために使うツール「Kanon Uploader」（以下「本アプリ」）が、Google のデータをどう扱うかを説明するものです。</p>
   <p>本アプリの利用者は運営者自身だけです。運営者以外の方が本アプリにログインすることはできず、運営者以外の方の Google アカウントのデータを本アプリが取得することはありません。</p>
+  <p>{{REVISED_DATE}} の改定で、本アプリが TikTok API for Business を通じて扱うデータについての節（<a href="#tiktok">9 章</a>）を加えました。1〜8 章（Google のデータの扱い）の内容は変わりません。</p>
 
   <h2>2. YouTube API サービスの利用</h2>
   <p>本アプリは YouTube API サービスを利用します。本アプリの利用には <a href="https://www.youtube.com/t/terms">YouTube 利用規約</a> が適用されます。Google によるデータの扱いは <a href="https://www.google.com/policies/privacy">Google プライバシー ポリシー</a> をご覧ください。</p>
@@ -64,6 +65,47 @@
   <h2>8. お問い合わせと変更</h2>
   <p>本アプリについてのお問い合わせは、Google の同意画面に表示されるサポート用の連絡先へお願いします。このポリシーを変更する時は、この頁を更新し、施行日を改めます。</p>
 
+  <h2 id="tiktok">9. TikTok API for Business の利用</h2>
+  <p>本アプリは、運営者自身の TikTok アカウントへ動画を投稿し、その結果と成績を確認するために、TikTok API for Business を利用します。この連携の利用者も運営者自身だけです。運営者以外の TikTok 利用者に認可を求めることはなく、運営者以外の方の TikTok のデータを本アプリが取得することはありません。TikTok によるデータの扱いは <a href="https://www.tiktok.com/legal/page/global/privacy-policy/en">TikTok プライバシー ポリシー</a> をご覧ください。</p>
+  <p><strong>9.1 扱う情報</strong></p>
+  <ul>
+    <li>認可の情報: 運営者がアクセスを許可した後に TikTok が返す 1 回限りの認可コード（すぐにトークンと交換し、保存しません）、アクセス トークンとリフレッシュ トークン、その有効期限、許可した権限の一覧、運営者の TikTok アカウントの識別子</li>
+    <li>投稿の時に TikTok へ送る情報: 運営者の動画ファイルのアドレス、説明文、公開範囲や AI 生成コンテンツの表示などの投稿の設定</li>
+    <li>投稿の結果: 投稿の依頼ごとの状態（処理中・完了・返ってきたエラーなど）と、公開した動画の ID とアドレス</li>
+    <li>統計: TikTok が運営者のアカウントと動画について提供する集計値（視聴回数・いいね・コメントの数・シェア・フォロワーの数・プロフィールの表示回数・視聴時間など）と、TikTok が集計の形でだけ提供する視聴者の内訳。個々の視聴者を特定するものではありません。</li>
+  </ul>
+  <p><strong>9.2 扱わない情報</strong></p>
+  <ul>
+    <li>他の TikTok 利用者のアカウント・プロフィール・動画・フォロワーの一覧</li>
+    <li>コメントの本文と、コメントした人が誰か</li>
+    <li>ダイレクト メッセージ</li>
+    <li>広告のアカウント、支払いの情報、連絡先、位置の情報</li>
+  </ul>
+  <p>これらが必要になった場合は、扱い始める前にこのポリシーを改めます。</p>
+  <p><strong>9.3 利用の目的</strong></p>
+  <ul>
+    <li>運営者の TikTok アカウントへ動画を投稿するため</li>
+    <li>投稿した動画が正しく公開されたかを確認するため</li>
+    <li>動画の成績を把握し、次の動画の制作に生かすため</li>
+  </ul>
+  <p>これ以外の目的には使いません。販売、広告の配信、広告を目的とした第三者への提供は行いません。</p>
+  <p><strong>9.4 保存と削除</strong></p>
+  <ul>
+    <li>トークンは、運営者が管理する機器の中の保護された認証情報の保管場所に置きます。この website や公開するソースコードには置きません。</li>
+    <li>統計は、運営者のアカウントの成績の記録として保持します。</li>
+    <li>TikTok が取得するために運営者が web 上（GitHub Pages の運営者が管理するアドレス）に置く動画ファイルは、投稿から数日以内に消します。</li>
+    <li>許可は TikTok の設定からいつでも取り消せます。取り消した時、または連携の利用をやめた時は、保存したトークンを 7 日以内に削除します。</li>
+  </ul>
+  <p><strong>9.5 共有</strong></p>
+  <ul>
+    <li>統計の数値は、運営者が次の制作を計画するための分析に使います。この分析には、運営者が利用する外部の AI サービスによる処理を含みます。渡すのは運営者自身のアカウントと動画の集計値で、運営者以外の個人を特定する情報は含みません。</li>
+    <li>上記と、7 章のホスティングの事業者（GitHub）による配信を除き、取得した情報を第三者に提供・販売・移転することはありません。</li>
+  </ul>
+  <p><strong>9.6 認可の後に戻る頁</strong></p>
+  <p>認可の後、TikTok はブラウザを https://kanon-uploader.chronoradius.com/auth/tiktok/callback/ へ戻し、アドレスに認可コードを付けます。この頁にはスクリプトがなく、コードをどこへも送らず、保存もしません。運営者の機器の上の本アプリがブラウザからコードを読み、TikTok と交換します。ホスティングの事業者のアクセスの記録に要求されたアドレスが残ることがありますが、コードは 1 回しか使えず、数分で期限が切れます。</p>
+  <p><strong>9.7 お問い合わせ</strong></p>
+  <p>TikTok の連携についてのお問い合わせは <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a> へお願いします。</p>
+
   <h2 class="en">Privacy Policy (English)</h2>
   <p class="en"><strong>Scope.</strong> This policy explains how "Kanon Uploader" (the "App"), a private tool operated by ChronoRadius (the "Operator") for the Operator's own YouTube channel, handles Google data. The Operator is the App's only user. No one else can sign in to the App, and the App does not obtain data from any other person's Google Account.</p>
   <p class="en"><strong>YouTube API Services.</strong> The App uses YouTube API Services. Use of the App is subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See also the <a href="https://www.google.com/policies/privacy">Google Privacy Policy</a>.</p>
@@ -73,6 +115,17 @@
   <p class="en"><strong>Revoking access and deletion.</strong> Access granted to the App can be revoked at any time from the Google Account <a href="https://security.google.com/settings/security/permissions">security settings</a>. After revocation the stored authorization data no longer works, and the Operator deletes the stored authorization data and retrieved data within 7 days of revocation.</p>
   <p class="en"><strong>This website.</strong> The App and this website do not store or read cookies or similar information on a visitor's device, and use no analytics or advertising. The hosting provider may keep access logs (such as IP addresses) in order to serve the pages.</p>
   <p class="en"><strong>Contact and changes.</strong> For inquiries, use the support contact shown on Google's consent screen. Changes to this policy are published on this page with a new effective date.</p>
+
+  <h2 class="en" id="tiktok-en">TikTok API for Business (English)</h2>
+  <p class="en"><strong>Revision.</strong> Effective December 15, 2026; revised {{REVISED_DATE}} to add this section on TikTok data. The sections above on Google data are unchanged.</p>
+  <p class="en"><strong>Scope.</strong> The App uses the TikTok API for Business to publish videos to the Operator's own TikTok account and to check the results and performance. The Operator is also the only user of this integration. The App does not ask other TikTok users to authorize it and does not obtain any other person's TikTok data. See also the <a href="https://www.tiktok.com/legal/page/global/privacy-policy/en">TikTok Privacy Policy</a>.</p>
+  <p class="en"><strong>Information handled.</strong> (1) Authorization data: the one-time authorization code TikTok returns after the Operator grants access (exchanged for tokens right away and not kept), the access token and refresh token, their expiry times, the list of granted permissions, and the identifier of the Operator's TikTok account. (2) What the App sends when publishing: the address of the Operator's video file, the caption, and post settings such as the visibility setting and the AI-generated content label. (3) Publishing results: the status of each publishing request (for example, processing, completed, or the error returned) and the ID and address of each published video. (4) Statistics: aggregated numbers TikTok provides for the Operator's own account and videos, such as views, likes, comment counts, shares, follower count, profile views and watch time, and audience breakdowns that TikTok provides only in aggregate. These do not identify individual viewers.</p>
+  <p class="en"><strong>Information not accessed.</strong> Other TikTok users' accounts, profiles, videos or follower lists; the text of comments or the identity of commenters; direct messages; advertising accounts, payment information, contacts or location data. If any of these is ever needed, this policy will be updated before it is accessed.</p>
+  <p class="en"><strong>Use.</strong> Only to publish videos to the Operator's own TikTok account, to confirm that each video was published correctly, and to understand video performance in order to plan future videos. It is not sold, used for advertising, or provided to third parties for advertising.</p>
+  <p class="en"><strong>Storage and deletion.</strong> Tokens are kept in a protected credential store on devices controlled by the Operator, never on this website or in published source code. Statistics are kept as records of the Operator's account performance. Video files that the Operator places on the web for TikTok to fetch (at an address on GitHub Pages controlled by the Operator) are deleted within a few days after publishing. Access can be revoked at any time from TikTok's settings; after revocation, or when the integration is no longer used, the stored tokens are deleted within 7 days.</p>
+  <p class="en"><strong>Sharing.</strong> Statistics are used in the Operator's own analysis for planning future videos, which includes processing by an external AI service the Operator uses; what is passed is the aggregated statistics of the Operator's own account and videos and contains no information identifying any other individual. Other than this and delivery by the hosting provider (GitHub) described above, the information is not provided, sold or transferred to third parties.</p>
+  <p class="en"><strong>Authorization return page.</strong> After authorization, TikTok sends the browser to https://kanon-uploader.chronoradius.com/auth/tiktok/callback/ with the authorization code in the address. That page contains no scripts and neither sends nor stores the code. The App on the Operator's device reads the code from the browser and exchanges it with TikTok. The hosting provider's access logs may record the requested address; the code can be used only once and expires within minutes.</p>
+  <p class="en"><strong>Contact.</strong> For inquiries about the TikTok integration, contact <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a>.</p>
 
   <footer><a href="./">Kanon Uploader</a> ／ © ChronoRadius</footer>
 </main>

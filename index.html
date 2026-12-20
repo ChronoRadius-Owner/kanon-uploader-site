@@ -15,10 +15,12 @@
   a { color: #0b57d0; }
   footer { margin-top: 56px; color: #666; font-size: 0.9rem; }
   .en { color: #444; }
+  img.logo { display: block; width: 72px; height: 72px; border-radius: 16px; margin: 0 0 16px; }
 </style>
 </head>
 <body>
 <main>
+  <img class="logo" src="assets/logo.png" alt="ChronoRadius">
   <h1>Kanon Uploader</h1>
   <p class="lead">運営者自身の YouTube チャンネルのための、運営者専用の投稿ツールです。</p>
 
@@ -41,8 +43,37 @@
     <li><a href="https://www.google.com/policies/privacy">Google プライバシー ポリシー</a></li>
   </ul>
 
+  <h2 id="tiktok">TikTok との連携</h2>
+  <p>Kanon Uploader は、TikTok API for Business を通じて、運営者が自分で制作した動画を運営者自身の TikTok アカウントへ投稿し、投稿の状態と、そのアカウントと動画の成績を確認するためにも使います。この連携も運営者専用です。運営者以外の TikTok 利用者に認可を求めることはなく、運営者以外の方のデータを取得することもありません。</p>
+  <ul>
+    <li>運営者の TikTok アカウントへ動画を投稿する（1 日 1 本。AI 生成コンテンツの表示を付ける）</li>
+    <li>投稿した動画が正しく公開されたかを確認する</li>
+    <li>運営者のアカウントと動画の統計（視聴回数など）を読む</li>
+  </ul>
+  <p>TikTok のデータの扱いは <a href="privacy.html#tiktok">プライバシー ポリシーの 9 章</a> に記載しています。</p>
+  <ul>
+    <li><a href="privacy.html#tiktok">プライバシー ポリシー（TikTok）</a></li>
+    <li><a href="terms.html">利用規約</a></li>
+    <li><a href="https://www.tiktok.com/legal/page/global/terms-of-service/en">TikTok 利用規約</a></li>
+  </ul>
+
+  <h2 id="operator">運営者について</h2>
+  <p>ChronoRadius は、AI キャラクター「カノン（Kanon）」を制作・運営しています。カノンが案内役をつとめる縦型のショート動画を毎日 1 本公開し、記事も書いています。動画は AI を使って制作したもので、公開する各プラットフォームで AI により生成したコンテンツであることを表示しています。</p>
+  <ul>
+    <li>YouTube: <a href="https://www.youtube.com/@Kanon_CR">@Kanon_CR</a>（ショート動画を毎日 1 本）</li>
+    <li>TikTok: <a href="{{TIKTOK_PROFILE_URL}}">{{TIKTOK_PROFILE_URL}}</a></li>
+    <li>note: <a href="https://note.com/cr_kanon">note.com/cr_kanon</a>（記事）</li>
+    <li>お問い合わせ: <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a></li>
+  </ul>
+
   <h2 class="en">About (English)</h2>
   <p class="en">Kanon Uploader is a private tool used only by its operator (ChronoRadius) to upload the operator's own videos to the operator's own YouTube channel, to confirm that each upload was published correctly, and to read the channel's own statistics and YouTube Analytics reports. It is not offered to the public, and it does not access any other person's data. The app uses YouTube API Services. See the <a href="privacy.html">Privacy Policy</a>, the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://www.google.com/policies/privacy">Google Privacy Policy</a>.</p>
+
+  <h2 class="en">TikTok (English)</h2>
+  <p class="en">Kanon Uploader is also used, through the TikTok API for Business, to publish the operator's own videos to the operator's own TikTok account (one video a day, labeled as AI-generated content), to confirm that each post was published correctly, and to read the statistics of that account and its videos. This integration is also for the operator only: it does not ask other TikTok users to authorize it, and it does not access any other person's data. How TikTok data is handled is described in <a href="privacy.html#tiktok-en">the TikTok section of the Privacy Policy</a>. See also our <a href="terms.html">Terms of Service</a> and the <a href="https://www.tiktok.com/legal/page/global/terms-of-service/en">TikTok Terms of Service</a>.</p>
+
+  <h2 class="en">About the operator (English)</h2>
+  <p class="en">ChronoRadius creates and runs Kanon, an AI character. We publish one vertical short video hosted by Kanon every day and also write articles. Our videos are made with AI tools, and we label them as AI-generated content on every platform where we publish. YouTube: <a href="https://www.youtube.com/@Kanon_CR">@Kanon_CR</a> ・ TikTok: <a href="{{TIKTOK_PROFILE_URL}}">{{TIKTOK_PROFILE_URL}}</a> ・ note: <a href="https://note.com/cr_kanon">note.com/cr_kanon</a> ・ Contact: <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a></p>
 
   <footer>© ChronoRadius</footer>
 </main>
